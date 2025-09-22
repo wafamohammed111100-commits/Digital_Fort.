@@ -1,0 +1,27 @@
+# Core Flask dependencies
+Flask==2.3.3
+Flask-Session==0.5.0
+Werkzeug==2.3.7
+
+# Security and cryptography
+bcrypt==4.0.1
+cryptography==41.0.7
+python-magic==0.4.27
+
+# Data handling and validation
+python-dateutil==2.8.2
+email-validator==2.1.0
+Pillow==10.1.0
+
+# HTTP requests
+requests==2.31.0
+
+# Development dependencies (optional)
+pytest==7.4.3
+pytest-cov==4.1.0
+black==23.11.0
+flake8==6.1.0
+
+# Production dependencies (optional)
+gunicorn==21.2.0
+gevent==23.9.1
